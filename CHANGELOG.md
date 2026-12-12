@@ -2,6 +2,8 @@
 
 All notable changes to this project will be documented in this file. See [commit-and-tag-version](https://github.com/absolute-version/commit-and-tag-version) for commit guidelines.
 
+## [8.0.21](https://github.com/kellyselden/move-semver-tags-action/compare/v8.0.20...v8.0.21) (2026-12-12)
+
 ## [8.0.20](https://github.com/kellyselden/move-semver-tags-action/compare/v8.0.19...v8.0.20) (2026-12-06)
 
 ## [8.0.19](https://github.com/kellyselden/move-semver-tags-action/compare/v8.0.18...v8.0.19) (2026-11-12)
